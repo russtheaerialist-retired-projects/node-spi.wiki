@@ -1,3 +1,4 @@
 Please list your projects that use node-spi here:
 
 * [node-adafruit-pixel](https://github.com/RussTheAerialist/node-adafruit-pixel)
+* [MAX7219.js](https://github.com/victorporof/MAX7219.js)
