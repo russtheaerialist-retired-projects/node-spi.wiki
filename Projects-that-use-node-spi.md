@@ -5,3 +5,4 @@ Please list your projects that use node-spi here:
 * [bbb-nrf24l01](https://github.com/thiagorp/bbb-nrf24l01)
 * [mcp3008](https://github.com/Gambiit/mcp3008.js.git)
 * [spi-mcp3008-tmp36](https://github.com/Imdsm/spi-mcp3008-tmp36)
+* [99bugs-led-display](https://github.com/sillevl/99bugs-led-display)
